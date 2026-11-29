@@ -11,7 +11,7 @@ requires-python = ">=3.12,<3.13"
 # Cada componente agrega las suyas en su PR.
 dependencies = [
     "fastapi==0.165.0",
-    "langchain-core==1.8.4",
+    "langchain-core==1.8.5",
     "langchain-openai==1.8.5",
     # Solo el cliente de trazas: el servidor de MLflow corre en su propio contenedor (D-010).
     "mlflow-tracing==3.18.0",
