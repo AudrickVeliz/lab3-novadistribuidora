@@ -10,15 +10,15 @@ requires-python = ">=3.12,<3.13"
 # Versiones exactas: local, CI y contenedores usan las mismas librerías.
 # Cada componente agrega las suyas en su PR.
 dependencies = [
-    "fastapi==0.165.0",
-    "langchain-core==1.8.4",
-    "langchain-openai==1.8.5",
+    "fastapi==0.165.1",
+    "langchain-core==1.9.0",
+    "langchain-openai==1.8.6",
     # Solo el cliente de trazas: el servidor de MLflow corre en su propio contenedor (D-010).
     "mlflow-tracing==3.18.0",
-    "pandas==3.1.1",
+    "pandas==3.1.2",
     "pyarrow==26.0.1",
     "pydantic==2.14.4",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
 ]
 
 [project.optional-dependencies]
