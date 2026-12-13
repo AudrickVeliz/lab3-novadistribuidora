@@ -25,15 +25,15 @@ dependencies = [
 # Las mismas herramientas en local (tools/verificar.py) y en CI (D-006).
 dev = [
     "actionlint-py==1.7.12.25",
-    "coverage==7.17.4",
-    "httpx2==2.16.2",
+    "coverage==7.18.0",
+    "httpx2==2.18.1",
     # El servidor y el almacén SQLite de MLflow: pruebas de trazas y servidor local.
-    "mlflow==3.18.0",
+    "mlflow==3.18.1",
     "pip-audit==2.10.1",
     "pytest==9.2.0",
     # uvicorn --env-file .env en local; en contenedores, compose entrega las variables.
     "python-dotenv==1.2.4",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 
 [tool.setuptools.packages.find]
